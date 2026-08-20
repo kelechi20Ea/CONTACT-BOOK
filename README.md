@@ -1,5 +1,7 @@
 # Contact Book
 
+**Live Demo:** [https://kelechi20ea.github.io/CONTACT-BOOK/](https://kelechi20ea.github.io/CONTACT-BOOK/)
+
 A simple contact management application that allows users to store, view, edit, delete and search personal contacts. All data is saved in the browser using Local Storage.
 
 ## Features
